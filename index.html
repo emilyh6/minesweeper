@@ -1,0 +1,136 @@
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap" rel="stylesheet">
+</head>
+<style>
+    * {
+        font-family: "Jersey 15", cursive;
+    }
+
+    body {
+        background-color: green;
+        user-select: false;
+        cursor: default;
+        color: white;
+    }
+
+    button {
+        padding: 8px 20px;
+        border-radius: 100px;
+        border: none;
+        color: white;
+        background-color: rgb(0, 59, 0);
+        cursor: pointer;
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    button:hover {
+        color: grey;
+    }
+
+    settings-button {
+        background-color: rgb(0, 0, 0, 0);
+        color: white;
+        cursor: pointer;
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    settings-button:hover {
+        color: grey;
+    }
+
+    interface {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: green;
+        padding: 20px 20px;
+        border: 4px black solid;
+        user-select: false;
+    }
+
+    infoText {
+        display: flex;
+        align-items: center;
+        column-gap: 20px;
+        font-size: 30px;
+        background-color: rgb(0, 59, 0);
+        padding: 8px 20px;
+        color: white;
+        margin-top: 20px;
+        user-select: false;
+    }
+
+    interText {
+        display: flex;
+        align-items: center;
+        column-gap: 20px;
+        font-size: 30px;
+        background-color: green;
+        padding: 8px 20px;
+        color: white;
+        margin-top: 20px;
+        user-select: false;
+    }
+</style>
+
+<body>
+    <div
+        style="display:flex; justify-content: space-evenly; align-items: center; padding: 12px; font-size: 25px; background-color: green;">
+        <button id="pauseButton">Pause</button>
+        <button id="flagButton">Flag</button>
+        <infoText>
+            <span>Mines Placed: </span><span id="mineCounter">0</span>
+        </infoText>
+        <infoText>
+            <span>Flags Placed: </span><span id="flagCounter">0</span>
+        </infoText>
+        <infoText>
+            <span>Timer: </span><span id="timerCounter">0:0</span>
+        </infoText>
+        <settings-button><i class="fa-solid fa-gear"></i></setting-button>
+    </div>
+    <div style="display: flex; justify-content: center;">
+        <interface id="gameInterface">
+            <div style="font-size: 50px;">Minesweeper</div>
+            <button id="resumeButton" style="display: none">Resume</button>
+            <div id="playMessage" style="font-size: 40px;
+            text-align: justify;
+            display: flex;
+            flex-direction: column;
+            align-items: center;">Play?</div>
+            <button id="eightGame">8 x 8</button>
+            <button id="sixteenGame">16 x 16</button>
+            <button id="thirtytwoGame">32 x 16</button>
+        </interface>
+        <interface id="settingsInterface" style="display: none;">
+            <div style="font-size: 50px;">Settings</div>
+            <interText><button id="toggleKey" style="margin-top: 0px;">Change</button><span>Flag Toggle Key: </span><span id="flagKey">F</span>
+            </interText>
+            <div style="font-size: 40px;">Simple Graphics</div>
+            <div>
+                <interText><input type="checkbox" id="simpleGrass" style="width: 25px; height: 25px; cursor: pointer;">Grass</input></interText>
+                <interText><input type="checkbox" id="simpleDirt" style="width: 25px; height: 25px; cursor: pointer;">Dirt</input></interText>
+                <interText><input type="checkbox" id="simpleFlag" style="width: 25px; height: 25px; cursor: pointer;">Flag</input></interText>
+            </div>
+            <button id="exitSettingsButton">Exit Settings</button>
+        </interface>
+        <canvas style="border: 4px black solid; cursor: pointer;"></canvas>
+    </div>
+</body>
+<!-- font awesome -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"
+    integrity="sha512-u3fPA7V8qQmhBPNT5quvaXVa1mnnLSXUep5PS1qo5NRzHwG19aHmNJnj1Q8hpA/nBWZtZD4r4AX6YOt5ynLN2g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- gsap -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+    integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="classes.js"></script>
+<script src="index.js"></script>
+<script src="events.js"></script>
