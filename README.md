@@ -10,7 +10,7 @@ The game features three map sizes: 8x8, 16x16, and 32x16. Stats are displayed al
 
 ![a losing message encouraging players to try again](docs/screenshots/lost.png)
 
-Modals for pausing the game and configuring the settings are displayed and controlled with JavaScript and Gsap Tweens. Settings offers players a customizable key binding to toggle flagging and sweeping, as well as the ability to turn on simpler graphics.
+Modals for pausing the game and configuring the settings are displayed and controlled with JavaScript and GSAP Tweens. Settings offers players a customizable key binding to toggle flagging and sweeping, as well as the ability to turn on simpler graphics.
 
 ![settings panel](docs/screenshots/settings.png)
 
@@ -19,9 +19,9 @@ Play a live version [here](https://emilyh6.github.io/minesweeper/)
 
 ## Installation
 To explore this project locally, follow these steps:
-1. Clone this repository to your local machine:
+1. Clone this repository to your local machine
 2. Navigate to the project directory
-3. Open the '**index.html**' file in your preffered web browser
+3. Open the '**index.html**' file in your preferred web browser
 
 ## Credit
 - 12x12 RGP Tileset by [Cyporkador](https://cypor.itch.io/12x12-rpg-tileset)
