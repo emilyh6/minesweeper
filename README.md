@@ -10,7 +10,7 @@ The game features three map sizes: 8x8, 16x16, and 32x16. Stats are displayed al
 
 ![a losing message encouraging players to try again](docs/screenshots/lost.png)
 
-Settings offers players a customizable key binding to toggle flagging and sweeping, as well as the ability to turn on simpler graphics.
+Modals for pausing the game and configuring the settings are displayed and controlled with JavaScript and Gsap Tweens. Settings offers players a customizable key binding to toggle flagging and sweeping, as well as the ability to turn on simpler graphics.
 
 ![settings panel](docs/screenshots/settings.png)
 
